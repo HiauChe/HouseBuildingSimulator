@@ -1,0 +1,28 @@
+{
+    "entries": [
+        {
+            "path": "Assets/HouseBuildingSimulator/Prefabs/Buildables/Furniture/Chairs/SM_Prop_DiningChair_01.prefab",
+            "ticks": 5248373651917387904
+        },
+        {
+            "path": "Assets/HouseBuildingSimulator/Prefabs/Buildables/Furniture/Chairs/SM_Prop_DiningChair_02 1.prefab",
+            "ticks": 5250629017581224697
+        },
+        {
+            "path": "Assets/HouseBuildingSimulator/Prefabs/Buildables/Furniture/Chairs/SM_Prop_DiningChair_02.prefab",
+            "ticks": 5248752176117387904
+        },
+        {
+            "path": "Assets/HouseBuildingSimulator/Prefabs/Buildables/Furniture/Tables/SM_Prop_Cafe_Table_Small_03.prefab",
+            "ticks": 5249311255407387904
+        },
+        {
+            "path": "Assets/HouseBuildingSimulator/Prefabs/Buildables/Furniture/Tables/SM_Prop_DiningTable_01.prefab",
+            "ticks": 5248752178327387904
+        },
+        {
+            "path": "Assets/HouseBuildingSimulator/Prefabs/Buildables/Furniture/Tables/SM_Prop_Shop_Table_06.prefab",
+            "ticks": 5249311250827387904
+        }
+    ]
+}

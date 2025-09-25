@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c75a60bea9e4744c89cd0f5bcdb82bb, type: 3}
+  m_Name: BuildCatalog
+  m_EditorClassIdentifier: 
+  items:
+  - {fileID: 11400000, guid: 595ce9ec4d5d6b849abcd3c86212f52d, type: 2}
+  - {fileID: 11400000, guid: 8acb89adb5c967e4e9ec1d45e13717f8, type: 2}
+  - {fileID: 11400000, guid: 31fc2f6c727fb8546a6ef8b880bf4d2c, type: 2}
+  - {fileID: 11400000, guid: 2eafe9f00a2e90248b6147c3c6204f9d, type: 2}
+  - {fileID: 11400000, guid: 1e6f6bfa7e4e09f47bed7b1c8ef3e0ad, type: 2}
+  - {fileID: 11400000, guid: 01675caa7ea1e2843b6b5f25c49b99bf, type: 2}
+  editorScanFolders:
+  - Assets\HouseBuildingSimulator\ScriptableObjects\BuildItemData
+  editorAutoAddNew: 1
